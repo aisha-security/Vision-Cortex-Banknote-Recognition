@@ -1,10 +1,11 @@
 # Vision Cortex — Offline Iraqi Banknote Recognition for the Visually Impaired
 
-**Note on Source Code & Dataset:** The source code, trained model weights (`best.pt`), and custom currency dataset are kept in a private repository due to academic and security considerations. This showcase documents the system architecture, real-world data engineering, mobile integration, and evaluation benchmarks. Happy to walk through the implementation details during technical interviews.
+**Note on Source Code & Dataset:** The source code, trained model weights (`best.pt`), and custom currency dataset are kept in a private repository due to academic guidelines and dataset licensing/privacy consideration. This showcase documents the system architecture, real-world data engineering, mobile integration, and evaluation benchmarks. Happy to walk through the implementation details during technical interviews.
 
 ## Overview
+> *"Becoming a reliable vision for those without."*
 
-Vision Cortex is an offline, real-time computer vision system built to help visually impaired individuals independently identify Iraqi Dinar (IQD) denominations. Combining **YOLOv8s** object detection (`1280×1280` resolution), a **multilingual voice feedback engine (Kurdish, Arabic, and English)**, and a companion **Flutter mobile prototype**, the system is designed for reliable, accessible, real-world use without requiring an internet connection.
+Vision Cortex is an offline, real-time computer vision system built to help visually impaired individuals independently identify Iraqi Dinar (IQD) denominations. Combining a two-stage **YOLOv8s** object detection (`1280×1280` resolution) + **CNN** validation pipeline, a **multilingual voice feedback engine (Kurdish, Arabic, and English)**, and a companion **Flutter mobile prototype**, the system is designed for reliable, accessible, real-world use without requiring an internet connection.
 
 ## Key Capabilities
 
@@ -79,7 +80,6 @@ Tested live under challenging conditions where static-benchmark models struggled
 * **Data Engineering:** Custom Dataset Curation, Manual Bounding-Box Annotation, Empirical Error Analysis
 * **Accessibility & Prototyping:** Multilingual TTS Audio Synthesis (Kurdish, Arabic, English), Hardware-Adaptive Execution (GPU / CPU Fallback), Flutter (Rapid Mobile UI Prototyping)
 
-## Contributors
 
 ## Contributors
 
