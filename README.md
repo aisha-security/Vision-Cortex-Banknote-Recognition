@@ -9,7 +9,7 @@ Vision Cortex is an offline, real-time computer vision system built to help visu
 
 ## Key Capabilities
 
-* **100% Offline Inference:** Runs locally on consumer hardware (laptop GPU with automatic CPU fallback) and mobile devices without relying on cloud APIs.
+* **100% Offline Inference (Desktop + Dual-Mode Android Companion):** Runs natively as a standalone desktop application (launched via CMD using the laptop's GPU with automatic CPU fallback) alongside a Flutter Android companion supporting both standalone on-device inference (phone NPU) and local-network offloading to the laptop for higher FPS, with zero cloud APIs.
 * **Confusion-Free Single-Bill Logic:** Enforces a strict single-bill detection constraint on screen to prevent overlapping bounding boxes and conflicting audio readouts.
 * **Multilingual Audio Accessibility:** Delivers clear, real-time spoken denomination feedback in Kurdish, Arabic, and English.
 * **Companion Mobile Prototype (Flutter):** Packaged the detection pipeline and voice feedback into a cross-platform Flutter interface for hands-on usability testing.
@@ -77,8 +77,8 @@ Tested live under challenging conditions where static-benchmark models struggled
 ## Tech Stack
 
 * **Computer Vision & Deep Learning:** Python, YOLOv8s (Ultralytics), OpenCV, PyTorch, Google Colab
-* **Data Engineering:** Custom Dataset Curation, Manual Bounding-Box Annotation, Empirical Error Analysis
-* **Accessibility & Prototyping:** Multilingual TTS Audio Synthesis (Kurdish, Arabic, English), Hardware-Adaptive Execution (GPU / CPU Fallback), Flutter (Rapid Mobile UI Prototyping)
+* **Data Engineering:** Custom Dataset Curation, Manual Bounding-Box Annotation ([Annotation Tool - LabelImg]), Empirical Error Analysis
+* **Accessibility & Prototyping:** Multilingual TTS Audio Synthesis (standard TTS for English & Arabic + [Kurdish TTS](https://www.kurdishtts.com/)), Hardware-Adaptive Execution (GPU / CPU Fallback), Flutter (Android Companion App)
 
 
 ## Contributors
